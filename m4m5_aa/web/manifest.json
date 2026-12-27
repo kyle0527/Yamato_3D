@@ -1,0 +1,118 @@
+{
+ "version": "M4/M5 v3 (accepted by Kyle 2026-12-26)",
+ "reference": "r4.2",
+ "files": [
+  {
+   "file": "HA127_Shielded_web_LOD0.glb",
+   "kb": 95.3,
+   "triangles": 4196,
+   "validator_errors": 0,
+   "validator_warnings": 0,
+   "sha256": "79b20f7850737cf8ee9a35336e8643a64ee4ba8d4513c6ca2d29980d3303794a"
+  },
+  {
+   "file": "HA127_Shielded_web_LOD1.glb",
+   "kb": 39.3,
+   "triangles": 1098,
+   "validator_errors": 0,
+   "validator_warnings": 0,
+   "sha256": "bc4e05f2dbe02f2a013e439ef35609de1fd709fafd9146b13a5b2e40886b5871"
+  },
+  {
+   "file": "HA127_Open_web_LOD0.glb",
+   "kb": 93.1,
+   "triangles": 4036,
+   "validator_errors": 0,
+   "validator_warnings": 0,
+   "sha256": "37d2d0d4b90c336831dd1656e7838e23323b6de2d11d45baf27df0d57ff72745"
+  },
+  {
+   "file": "HA127_Open_web_LOD1.glb",
+   "kb": 37.0,
+   "triangles": 984,
+   "validator_errors": 0,
+   "validator_warnings": 0,
+   "sha256": "18966fe55727c363e3b8228a3c068d18e08aba571512dcd7f611381145147766"
+  },
+  {
+   "file": "Triple25_Shielded_web_LOD0.glb",
+   "kb": 69.3,
+   "triangles": 2706,
+   "validator_errors": 0,
+   "validator_warnings": 0,
+   "sha256": "1768dd687413359eee18253e00f7e7185c78192b5a2f7c4ad822475517781218"
+  },
+  {
+   "file": "Triple25_Shielded_web_LOD1.glb",
+   "kb": 29.0,
+   "triangles": 582,
+   "validator_errors": 0,
+   "validator_warnings": 0,
+   "sha256": "ef36ca732db32647adbf98cbd78bf5c80844b822f5da1c60ab396b2e24559a37"
+  },
+  {
+   "file": "Triple25_Open_web_LOD0.glb",
+   "kb": 71.6,
+   "triangles": 2918,
+   "validator_errors": 0,
+   "validator_warnings": 0,
+   "sha256": "85acbbb8fa9ead87237563918e0868d69a4fe03e2f744da453fef7793ab87a43"
+  },
+  {
+   "file": "Triple25_Open_web_LOD1.glb",
+   "kb": 27.2,
+   "triangles": 536,
+   "validator_errors": 0,
+   "validator_warnings": 0,
+   "sha256": "7dae3c367e5ac97557e74a50b29a44b3549a0d05c84e3a803eb2249e02f993ef"
+  },
+  {
+   "file": "Single25_web_LOD0.glb",
+   "kb": 47.0,
+   "triangles": 1318,
+   "validator_errors": 0,
+   "validator_warnings": 0,
+   "sha256": "b4cc72f9eedf8753d05d00f5e333032519b6cfcf9751b9f91cc1eacc1ac04c0b"
+  },
+  {
+   "file": "Single25_web_LOD1.glb",
+   "kb": 21.4,
+   "triangles": 284,
+   "validator_errors": 0,
+   "validator_warnings": 0,
+   "sha256": "82af7a42be064d7b05db79b550a674b2d0354b78d216777c9d29a77b192889a5"
+  },
+  {
+   "file": "Twin13_web_LOD0.glb",
+   "kb": 46.8,
+   "triangles": 1392,
+   "validator_errors": 0,
+   "validator_warnings": 0,
+   "sha256": "9c8899da78da2f5b2e5af80cf57f57d1f21ba146cb8fc8066af6c70f3b284688"
+  },
+  {
+   "file": "Twin13_web_LOD1.glb",
+   "kb": 20.3,
+   "triangles": 276,
+   "validator_errors": 0,
+   "validator_warnings": 0,
+   "sha256": "6bcdeefbc138688b25efdf24aa82f6c138e91ca155bdbd83a17f4c1b8c2949ce"
+  },
+  {
+   "file": "HADirector94_web_LOD0.glb",
+   "kb": 49.2,
+   "triangles": 1500,
+   "validator_errors": 0,
+   "validator_warnings": 0,
+   "sha256": "bd78ee75e88d14bc542c13b89e456d350707bb7284d5eb07881c1a9ec97e28fe"
+  },
+  {
+   "file": "HADirector94_web_LOD1.glb",
+   "kb": 20.2,
+   "triangles": 380,
+   "validator_errors": 0,
+   "validator_warnings": 0,
+   "sha256": "c16a62e564bea87ea9326084de73454147957ccdb5d4e96083bac807b2dfd4db"
+  }
+ ]
+}
